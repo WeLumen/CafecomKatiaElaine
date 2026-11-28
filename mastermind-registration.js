@@ -1,5 +1,13 @@
 const registrationForm = document.querySelector('#mastermind-form');
 const registrationContact = document.querySelector('#registration-contact');
+const registrationOffer = document.querySelector('#registration-offer');
+const registrationWhatsApp = document.querySelector('#registration-whatsapp');
+const registrationSubmit = registrationForm.querySelector('button[type="submit"]');
+
+registrationOffer.querySelector('.marketing-offer-close').addEventListener('click', () => {
+  registrationOffer.hidden = true;
+  registrationSubmit.focus();
+});
 
 registrationForm.addEventListener('submit', (event) => {
   event.preventDefault();
@@ -17,7 +25,10 @@ registrationForm.addEventListener('submit', (event) => {
 
   const contactUrl = new URL(registrationContact.href);
   contactUrl.searchParams.set('text', message.join('\n'));
-  window.location.assign(contactUrl.href);
+  registrationWhatsApp.href = contactUrl.href;
+  registrationOffer.hidden = false;
+  registrationOffer.querySelector('h3').focus();
+  registrationWhatsApp.click();
 });
 
 registrationForm.hidden = false;

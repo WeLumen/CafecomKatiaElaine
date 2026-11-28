@@ -2463,6 +2463,7 @@
       #certificate-form button { justify-self: start; }
       #certificate-form button:disabled { opacity: .65; }
 </style>
+    <link rel="stylesheet" href="marketing-offer.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&amp;display=swap"/>
   </head>
   <body>
@@ -3048,7 +3049,7 @@
           </div>
         </div>
       </section>
-      <section class="section" id="ingressos"><h2>Inscrições encerradas</h2><p>Esta edição aconteceu em 21 de novembro de 2026.</p><a class="btnGold" href="#certificados">Emitir certificado</a> <a href="index.html">Conheça o Mastermind Podológico</a></section>
+      <section class="section" id="ingressos"><h2>Inscrições encerradas</h2><p>Esta edição aconteceu em 21 de novembro de 2026.</p><a class="btnGold" id="certificate-entry" href="#certificados">Emitir certificado</a> <a href="index.html">Conheça o Mastermind Podológico</a></section>
       <section class="section infoGrid" id="informacoes">
         <div>
           <span class="kicker">Programe-se</span>
@@ -3224,6 +3225,13 @@
           <button class="btnGold" type="submit">Baixar certificado em PDF</button>
         </form>
         <p id="certificate-status" role="status"></p>
+        <section class="marketing-offer" id="mesa-marketing-offer" aria-labelledby="mesa-marketing-title" hidden>
+          <button class="marketing-offer-close" type="button" aria-label="Fechar oferta">×</button>
+          <h3 id="mesa-marketing-title">Análise estratégica de marketing para sua clínica</h3>
+          <p>Identifique oportunidades de posicionamento, captação e vendas para seu consultório ou marca.</p>
+          <p><strong>Condição:</strong> oferta para quem participou da 3ª Mesa Redonda de Podologia.</p>
+          <a class="btnGold" href="https://wa.me/5511968106788?text=Ol%C3%A1!%20Participei%20da%203%C2%AA%20Mesa%20Redonda%20de%20Podologia%20e%20quero%20solicitar%20minha%20an%C3%A1lise%20de%20marketing.">Quero minha análise de marketing</a>
+        </section>
       </section>
     </main>
     <footer class="ke-footer" id="contato">

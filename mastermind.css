@@ -172,6 +172,16 @@ h1 em { display: block; color: var(--gold); }
 .price { color: var(--plum); font-size: 2.4rem; font-weight: 700; line-height: 1.2; }
 .price span { font-size: .9rem; font-weight: 500; }
 .booking-note, .booking-consumption { font-size: .9rem; }
+.confirmation-card { max-width: 48rem; }
+.confirmation-card h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+.confirmation-card .marketing-bonus {
+  width: 100%;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border-radius: .75rem;
+  background: var(--blush);
+}
+.marketing-bonus h2, .marketing-bonus p, .marketing-bonus h3 { margin: 0 0 .75rem; }
+.marketing-bonus .button { text-align: center; }
 .booking-details .button:focus-visible { outline-color: var(--plum); }
 .registration-form { display: grid; gap: .9rem; width: 100%; }
 .registration-form[hidden], #registration-contact[hidden] { display: none; }

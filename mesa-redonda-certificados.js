@@ -3,6 +3,15 @@
   const input = document.getElementById('certificate-name');
   const status = document.getElementById('certificate-status');
   const button = form.querySelector('button');
+  const marketingOffer = document.getElementById('mesa-marketing-offer');
+  const certificateEntry = document.getElementById('certificate-entry');
+  certificateEntry.addEventListener('click', () => {
+    marketingOffer.hidden = false;
+  });
+  marketingOffer.querySelector('.marketing-offer-close').addEventListener('click', () => {
+    marketingOffer.hidden = true;
+    (form.hidden ? certificateEntry : input).focus();
+  });
 
   if (!window.crypto?.subtle) {
     status.textContent = 'Abra a página por HTTPS para baixar seu certificado ou fale com a organização pelo WhatsApp.';
@@ -46,6 +55,7 @@
       link.remove();
       setTimeout(() => URL.revokeObjectURL(url), 60_000);
       status.textContent = 'Download iniciado.';
+      marketingOffer.hidden = false;
     } catch {
       status.textContent = 'Não foi possível baixar o certificado. Tente novamente ou fale com a organização.';
     } finally {
