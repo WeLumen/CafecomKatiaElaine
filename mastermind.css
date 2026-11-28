@@ -43,14 +43,14 @@ h3 { font-size: 1.25rem; margin-bottom: .65rem; }
 .site-header nav a:not(.button):hover,
 .site-header nav a:not(.button):focus-visible { color: var(--gold); }
 .site-header nav .button { padding: .65rem 1rem; }
-.brand {
+.site-header .brand {
   display: inline-flex;
   align-items: center;
   gap: .65rem;
   font: 700 1.25rem var(--display);
   text-decoration: none;
 }
-.brand img {
+.site-header .brand img {
   width: 3rem;
   height: 3rem;
   flex: none;
@@ -58,7 +58,7 @@ h3 { font-size: 1.25rem; margin-bottom: .65rem; }
   border: 2px solid var(--gold);
   border-radius: 50%;
 }
-.brand small { display: block; margin-top: .15rem; font: 500 .72rem 'DM Sans', system-ui, sans-serif; }
+.site-header .brand small { display: block; margin-top: .15rem; font: 500 .72rem 'DM Sans', system-ui, sans-serif; }
 .hero {
   background:
     radial-gradient(ellipse at 74% 50%, #6d466c 0%, transparent 47%),
