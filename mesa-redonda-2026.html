@@ -132,14 +132,6 @@
         color: #643052 !important;
         font-weight: bold;
       }
-      .menu-button {
-        display: none;
-        background: none;
-        border: 1px solid #efd9e3;
-        border-radius: 5px;
-        color: white;
-        padding: 10px;
-      }
       .hero {
         background:
           radial-gradient(ellipse at 74% 50%, #6d466c 0%, transparent 47%),
@@ -686,35 +678,8 @@
         .topbar {
           padding: 12px 4%;
         }
-        nav {
-          display: none;
-          position: absolute;
-          top: 100%;
-          left: 0;
-          right: 0;
-          padding: 14px 6% 20px;
-          background: #643052;
-          box-shadow: 0 15px 25px #1d0f1a55;
-          align-items: stretch;
-          flex-direction: column;
-          gap: 0;
-        }
-        nav.is-open {
-          display: flex;
-        }
-        nav a {
-          padding: 13px 4px;
-          font-size: 13px;
-          border-bottom: 1px solid #ffffff30;
-        }
-        nav a.topcta {
-          margin-top: 9px;
-          text-align: center;
-        }
-        .menu-button {
-          display: block;
-          margin-left: auto;
-        }
+        .topbar { flex-wrap: wrap; gap: .65rem; }
+        .topbar #main-nav { flex-wrap: wrap; gap: .65rem; }
         .brand img {
           height: 39px;
           width: 39px;
@@ -2464,6 +2429,7 @@
       #certificate-form button:disabled { opacity: .65; }
 </style>
     <link rel="stylesheet" href="marketing-offer.css">
+    <link rel="stylesheet" href="mobile-navigation.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&amp;display=swap"/>
   </head>
   <body>
@@ -2484,16 +2450,6 @@
           ><small>3ª Mesa Redonda de Podologia</small></span
         >
       </a>
-      <button
-        aria-controls="main-nav"
-        aria-expanded="false"
-        aria-label="Abrir menu"
-        class="menu-button"
-        id="menu-button"
-        type="button"
-      >
-        ☰ Menu
-      </button>
       <nav aria-label="Navegação principal" id="main-nav">
         <a href="#sobre">O encontro</a><a href="#temas">Temas</a
         ><a href="#palestrantes">Mesa e palestrantes</a
@@ -3317,23 +3273,7 @@
     </dialog>
     <script src="checkin.js" defer></script>
     <script src="mesa-redonda-certificados.js" defer></script>
-    <script>
-      (() => {
-        "use strict";
-        const nav = document.querySelector('#main-nav'), menu = document.querySelector('#menu-button');
-        menu.addEventListener("click", () => {
-          const state = nav.classList.toggle("is-open");
-          menu.setAttribute("aria-expanded", String(state));
-          menu.setAttribute("aria-label", state ? "Fechar menu" : "Abrir menu");
-        });
-        nav.querySelectorAll("a").forEach((a) =>
-          a.addEventListener("click", () => {
-            nav.classList.remove("is-open");
-            menu.setAttribute("aria-expanded", "false");
-          }),
-        );
-      })();
-    </script>
+    <script src="mobile-navigation.js" defer></script>
     <!-- Acesso rápido ao WhatsApp da organização -->
     <a
       aria-label="Falar com a organização do Café com Kátia Elaine pelo WhatsApp"

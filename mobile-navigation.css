@@ -1,0 +1,75 @@
+.mobile-menu-trigger { display: none; }
+.mobile-drawer:not([open]) { display: none; }
+
+@media (max-width: 46rem) {
+  header.mobile-menu-ready #main-nav { display: none; }
+  header.mobile-menu-ready .mobile-menu-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    flex-shrink: 0;
+    margin-inline-start: auto;
+  }
+}
+
+.mobile-menu-trigger, .mobile-drawer-close {
+  min-height: 44px;
+  padding: .5rem .7rem;
+  border: 1px solid #ebcddd;
+  border-radius: .55rem;
+  background: transparent;
+  color: #fff9f1;
+  font: 700 .875rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.mobile-menu-trigger:hover, .mobile-drawer-close:hover { background: #fff2; }
+.mobile-menu-trigger:focus-visible, .mobile-drawer-close:focus-visible,
+.mobile-drawer a:focus-visible { outline: 2px solid #fac504; outline-offset: 3px; }
+
+.mobile-drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  box-sizing: border-box;
+  width: min(22rem, calc(100% - 2rem));
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  padding: max(1rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom));
+  border: 0;
+  border-inline-start: 1px solid #c990b4;
+  background: #47213e;
+  color: #fff9f1;
+  box-shadow: -14px 0 44px #24102055;
+}
+.mobile-drawer::backdrop { background: rgb(24 12 22 / 55%); }
+body:has(.mobile-drawer[open]) { overflow: hidden; }
+.mobile-drawer-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font: 700 1.125rem/1.2 system-ui, sans-serif;
+}
+.mobile-drawer-close { min-width: 44px; font-size: 1.4rem; }
+.mobile-drawer nav { display: grid; gap: .25rem; }
+.mobile-drawer nav a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: .65rem .75rem;
+  border-radius: .45rem;
+  color: inherit;
+  font: 600 1rem/1.3 system-ui, sans-serif;
+  text-decoration: none;
+}
+.mobile-drawer nav a:hover { background: #fff2; }
+.mobile-drawer nav .mobile-drawer-cta {
+  margin-top: .5rem;
+  justify-content: center;
+  background: #fac504;
+  color: #47213e;
+}
+.mobile-drawer nav .mobile-drawer-cta:hover { background: #ffda54; }
