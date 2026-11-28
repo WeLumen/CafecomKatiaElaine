@@ -1,4 +1,12 @@
-# ☕ Café com Kátia Elaine — 3ª Mesa Redonda de Podologia
+# ☕ Café com Kátia Elaine
+
+A página inicial (`index.html`, com `mastermind.css`) apresenta o **Mastermind Podológico**, de 1º de fevereiro de 2027. O formulário de inscrição prepara uma mensagem no WhatsApp da organização com o nome, o telefone e o interesse opcional na caneca. A pessoa envia a mensagem pelo WhatsApp para solicitar a vaga.
+
+A **3ª Mesa Redonda de Podologia** continua disponível em `mesa-redonda-2026.html`, com inscrições encerradas e acesso ao check-in da edição. A descrição abaixo registra essa edição.
+
+Para atualizar o endereço do evento, publique o conteúdo do projeto no mesmo destino, incluindo as páginas HTML, a folha de estilos, `checkin.js` e os arquivos de imagem e PDF.js que elas referenciam.
+
+## 3ª Mesa Redonda de Podologia
 
 Site oficial de apresentação do **Café com Kátia Elaine — 3ª Mesa Redonda de Podologia**, um encontro dedicado a compartilhar conhecimento, experiências e conexões entre profissionais e estudantes da Podologia.
 
@@ -42,13 +50,19 @@ O projeto é um site estático e não exige instalação de dependências, servi
 
 ### Publicação no GitHub Pages
 
-1. Envie `index.html`, `README.md` e `preview-site.png` para a raiz do repositório.
+1. Envie os arquivos do projeto para a raiz do repositório, mantendo a estrutura de pastas.
 2. No GitHub, acesse **Settings → Pages**.
 3. Em **Build and deployment**, selecione **Deploy from a branch**.
 4. Escolha a branch `main` e a pasta **/(root)** e salve.
 5. Aguarde a publicação. O endereço aparecerá na própria seção **Pages**.
 
 > O `index.html` foi otimizado para ficar abaixo do limite de 25 MB da interface de upload do GitHub.
+
+## Certificados da 3ª Mesa Redonda
+
+Na página `mesa-redonda-2026.html`, o botão **Emitir certificado** leva ao formulário de download. Qualquer pessoa que saiba o nome completo usado na inscrição pode baixar o certificado correspondente.
+
+Publique `mesa-redonda-certificados.js` e `assets/certificados-2026/` junto com a página. O formulário funciona por HTTPS ou em um servidor local no endereço `localhost`. A busca aceita diferenças de acentos, maiúsculas e espaços.
 
 ## Check-in na recepção
 
@@ -58,7 +72,7 @@ O PDF e as marcações são salvos no navegador do aparelho usado na recepção.
 
 Para publicar o painel, inclua `checkin.js` e a pasta `assets/pdfjs/` junto com `index.html`. O PDF de respostas fica com a equipe da recepção.
 
-## 🎟️ Inscrição e pagamento
+## 🎟️ Histórico de inscrição e pagamento da 3ª Mesa Redonda
 
 A jornada apresentada no site é:
 
